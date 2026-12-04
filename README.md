@@ -40,10 +40,12 @@
 <!-- Mission & System Core -->
 <table align="center" width="100%" border="0" cellspacing="10" cellpadding="0">
 <tr>
+  
 <td width="33%" valign="top">
 <h4>🎯 Primary Directive</h4>
 <p>Engineering responsive, high-fps web applications, resilient backend architectures, and hardware automation systems. Driven by complex state synchronization and low-latency user interfaces.</p>
 </td>
+
 <td width="33%" valign="top">
 <h4>🎓 Current Milestone</h4>
 <p>Undergraduate in <b>Computer Science and Engineering</b>. Former Web Development Intern at <b>Axlero Solutions</b>, actively competing across national innovation hackathons.</p>
