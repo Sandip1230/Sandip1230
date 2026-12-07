@@ -204,7 +204,6 @@ I am actively open to partnering on:
   🎖️ <b>NPTEL Certified</b><br>
   <sub>Official Elite certification in <i>Programming in Java</i>.</sub>
 </p>
-
 </td>
 
 <!-- RIGHT: CONTACT -->
@@ -217,7 +216,6 @@ I am actively open to partnering on:
   <img src="https://img.shields.io/badge/LinkedIn-Sandip%20Maitra-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Contact">
 </a>
 <br><br>
-
 <a href="mailto:maitrasandip99@gmail.com">
   <img src="https://img.shields.io/badge/Email-maitrasandip99%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact">
 </a>
@@ -227,7 +225,6 @@ I am actively open to partnering on:
   <img src="https://img.shields.io/badge/GitHub-Sandip1230-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
 </a>
 </td>
-
 </tr>
 </table>
 
