@@ -206,6 +206,7 @@ I am actively open to partnering on:
 </p>
 </td>
 
+
 <!-- RIGHT: CONTACT -->
 <td width="33%" valign="top" align="center">
 
@@ -220,6 +221,7 @@ I am actively open to partnering on:
   <img src="https://img.shields.io/badge/Email-maitrasandip99%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact">
 </a>
 <br><br>
+
 
 <a href="https://github.com/Sandip1230">
   <img src="https://img.shields.io/badge/GitHub-Sandip1230-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
