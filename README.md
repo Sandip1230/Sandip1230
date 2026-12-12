@@ -206,7 +206,6 @@ I am actively open to partnering on:
 </p>
 </td>
 
-
 <!-- RIGHT: CONTACT -->
 <td width="33%" valign="top" align="center">
 
