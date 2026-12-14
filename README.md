@@ -100,6 +100,8 @@
 <h3 align="center">🧪 Flagship Projects</h3>
 <br>
 
+
+
 <ul style="list-style-type: none; padding-left: 0;">
   <li>
     <b>⚡ <a href="https://github.com/Sandip1230">SyncSpace</a></b><br>
@@ -107,6 +109,7 @@
   </li>
   <br>
   <li>
+    
     <b>🖥️ <a href="https://github.com/Sandip1230">Matrixon</a></b><br>
     Terminal-based web learning experience integrating custom cyberpunk themes and client-side <code>WebGPU</code> AI models.
   </li>
