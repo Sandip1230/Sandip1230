@@ -41,7 +41,6 @@
 <!-- Mission & System Core -->
 <table align="center" width="100%" border="0" cellspacing="10" cellpadding="0">
 <tr>
-  
 <td width="33%" valign="top">
 <h4>🎯 Primary Directive</h4>
 <p>Engineering responsive, high-fps web applications, resilient backend architectures, and hardware automation systems. Driven by complex state synchronization and low-latency user interfaces.</p>
@@ -64,7 +63,6 @@
 
 <table border="0" cellspacing="10" cellpadding="0" width="100%">
 <tr>
-
 <!-- LEFT: TECH STACK MATRIX -->
 <td width="42%" valign="top" align="center">
 
